@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I hid you in Marcus's gym bag at 6:30 and he carried you to spin class"
-    " \u2014 ring there, we're both fugitives."
+    "I hid you in Marcus's gym bag at 6:30, he carried you to spin class,"
+    " and his towel knows your name \u2014 ring there, we're both fugitives."
 )
 
 
